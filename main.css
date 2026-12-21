@@ -21,9 +21,9 @@ body {
 #tree.placing {
     outline: 3px dashed gold;
 }
-.outline {
+button {
     background: rgb(5, 5, 58);
-    color: inherit;
+    color: #dcd6aa;
     font-size: 18px;
     padding: 10px;
     border-radius: 15px;
