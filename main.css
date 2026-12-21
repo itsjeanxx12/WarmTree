@@ -1,0 +1,46 @@
+body {
+    background: #3d040a;
+    color: #dcd6aa;
+    font-family: cursive;
+    text-align: center;
+    padding: 10px;
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+ 
+#treeImage {
+    display: block;
+    width: 350px;
+    max-width: 80vw;
+    height: auto;
+}
+#tree.placing {
+    outline: 3px dashed gold;
+}
+.outline {
+    background: rgb(5, 5, 58);
+    color: inherit;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 15px;
+}
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+ 
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#tree.placing .gift {
+    pointer-events: none;
+}
+* {
+    box-sizing: border-box;
+}
